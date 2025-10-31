@@ -29,7 +29,7 @@ Messages are dynamically displayed in a chat-like interface, with different alig
 ### 01. Clone the Repository
 
 ```bash
- git clone git@github.com:mandarini/openai-assistant-demo.git
+ git clone https://github.com/CodeKraken-cmd/openai-assistant-demo.git
 ```
 
 ### 02. Install Dependencies
